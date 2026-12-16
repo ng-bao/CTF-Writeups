@@ -53,32 +53,39 @@ My CTF writeups related to **Digital Forensics**, grouped by challenge category.
 
 ## Steganography
 
-Challenges involving hidden data in files and media, including images, audio, metadata, and embedded content.
-
-| Challenge | Writeup |
-|---|---|
-| Crypt-art | [Writeup](Root_me/Crypt-art.md) |
-| EXIF - Metadata | [Writeup](Root_me/EXIF-Metadata.md) |
-| EXIF - Thumbnail | [Writeup](Root_me/EXIF-Thumbnail.md) |
-| PDF - Embedded | [Writeup](Root_me/PDF-Embedded.md) |
-| PNG EMD | [Writeup](Root_me/PNG-EMD.md) |
-| Poem from Space | [Writeup](Root_me/Poem_from_Space.md) |
-| Steganomobile | [Writeup](Root_me/Steganomobile.md) |
+| Challenge               | Writeup                                       |
+| ----------------------- | --------------------------------------------- |
+| Crypt-art               | [Writeup](Root_me/Crypt-art.md)               |
+| EXIF - Metadata         | [Writeup](Root_me/EXIF-Metadata.md)           |
+| EXIF - Thumbnail        | [Writeup](Root_me/EXIF-Thumbnail.md)          |
+| PDF - Embedded          | [Writeup](Root_me/PDF-Embedded.md)            |
+| PNG EMD                 | [Writeup](Root_me/PNG-EMD.md)                 |
+| Poem from Space         | [Writeup](Root_me/Poem_from_Space.md)         |
+| Steganomobile           | [Writeup](Root_me/Steganomobile.md)           |
 | Twitter Secret Messages | [Writeup](Root_me/Twitter_Secret_Messages.md) |
-| TXT - George and Alfred | [Writeup](Root_me/TXT-George_and_Alfred.md) |
-| WAV - Noise Analysis | [Writeup](Root_me/WAV-Noise_analysis.md) |
-| WAV - Spectral Analysis | [Writeup](Root_me/WAV-Spectral_analysis) |
-| Yellow Dots | [Writeup](Root_me/Yellow_dots.md) |
-| Spotify | [Writeup](freshman/spotify.md) |
-| Silent Archive | [Writeup](UTCTF/Silent_Archive.md) |
+| TXT - George and Alfred | [Writeup](Root_me/TXT-George_and_Alfred.md)   |
+| WAV - Noise Analysis    | [Writeup](Root_me/WAV-Noise_analysis.md)      |
+| WAV - Spectral Analysis | [Writeup](Root_me/WAV-Spectral_analysis)      |
+| Yellow Dots             | [Writeup](Root_me/Yellow_dots.md)             |
+| Spotify                 | [Writeup](freshman/spotify.md)                |
+| Silent Archive          | [Writeup](UTCTF/Silent_Archive.md)            |
+|                         |                                               |
+
+## Endpoint Forensics
+
+| Challenge       | Source         | Writeup                                  |
+| --------------- | -------------- | ---------------------------------------- |
+| GhostTunnel Lab | Cyberdefenders | [Writeup](GhostTunnel.md) |
+ 
 
 ## Misc
 
 Challenges that do not fit the categories above.
 
 | Challenge | Writeup |
-|---|---|
-| Dumpwn | [Writeup](SecurinetsCTF/Dumpwn.md) |
+| --------- | ------- |
+|           |         |
+
 
 ---
 
