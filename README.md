@@ -69,7 +69,7 @@ My CTF writeups related to **Digital Forensics**, grouped by challenge category.
 | Yellow Dots             | [Writeup](Root_me/Yellow_dots.md)             |
 | Spotify                 | [Writeup](freshman/spotify.md)                |
 | Silent Archive          | [Writeup](UTCTF/Silent_Archive.md)            |
-|                         |                                               |
+
 
 ## Endpoint Forensics
 
