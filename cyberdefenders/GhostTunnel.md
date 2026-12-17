@@ -29,3 +29,8 @@ Answer: `6`
 
 ---
 Question 3: Kernel version strings are shared by every host running the same package build. What is the unique build ID of the kernel binary running on pay-api-03?
+
+With that question, we need to investigate the memory image. We all know this server is running linux so we will use linux's plugin to analyze it. To check the Kernel version, we used the `linux.vmcoreinfo.VMCoreInfo` to check it
+
+> VMCOREINFO is a special ELF note section. It contains various information from the kernel like structure size, page size, symbol values, field offsets, etc. These data are packed into an ELF note section and used by user-space tools like crash and makedumpfile to analyze a kernel’s memory layout.
+
