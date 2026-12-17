@@ -4,25 +4,26 @@ My CTF writeups related to **Digital Forensics**, grouped by challenge category.
 
 ## Table of Contents
 
-- [Memory Forensics](#memory-forensics)
-- [Network Forensics](#network-forensics)
-- [Disk and Host Forensics](#disk-and-host-forensics)
+- [Memory Forensics](#memory%20forensics)
+- [Network Forensics](#network%20forensics)
+- [Disk and Host Forensics](#disk%20and%20host%20forensics)
 - [Steganography](#steganography)
+- [Endpoint Forensics](#endpoint%20forensics)
 - [Misc](#misc)
 
 ---
 
 ## Memory Forensics
 
-| Challenge | Writeup |
-|---|---|
-| Lab 1 | [Writeup](Memory/Lab_1.md) |
-| Lab 2 | [Writeup](Memory/Lab_2.md) |
-| Lab 3 | [Writeup](Memory/Lab_3.md) |
-| Lab 4 | [Writeup](Memory/Lab_4.md) |
-| Lab 5 | [Writeup](Memory/Lab_5.md) |
-| Lab 6 | [Writeup](Memory/Lab_6.md) |
-| Lab 7 | [Writeup](Memory/Lab_7.md) |
+| Challenge      | Writeup                            |
+| -------------- | ---------------------------------- |
+| Lab 1          | [Writeup](Memory/Lab_1.md)         |
+| Lab 2          | [Writeup](Memory/Lab_2.md)         |
+| Lab 3          | [Writeup](Memory/Lab_3.md)         |
+| Lab 4          | [Writeup](Memory/Lab_4.md)         |
+| Lab 5          | [Writeup](Memory/Lab_5.md)         |
+| Lab 6          | [Writeup](Memory/Lab_6.md)         |
+| Lab 7          | [Writeup](Memory/Lab_7.md)         |
 | Cold Workspace | [Writeup](UTCTF/Cold_Workspace.md) |
 
 ## Network Forensics
@@ -70,14 +71,12 @@ My CTF writeups related to **Digital Forensics**, grouped by challenge category.
 | Spotify                 | [Writeup](freshman/spotify.md)                |
 | Silent Archive          | [Writeup](UTCTF/Silent_Archive.md)            |
 
-
 ## Endpoint Forensics
 
 | Challenge       | Source         | Writeup                                  |
 | --------------- | -------------- | ---------------------------------------- |
 | GhostTunnel Lab | Cyberdefenders | [Writeup](GhostTunnel.md) |
  
-
 ## Misc
 
 Challenges that do not fit the categories above.
