@@ -17,7 +17,9 @@ We were given 2 artifacts:
  Question 1: The SOC flagged egress traffic that pay-api-03 has no reason to generate. Among the otherwise ordinary traffic, one flow uses an IP protocol that is neither TCP, UDP, nor ICMP. What is the IP protocol number of that flow?
  
 First, we checked how many and each type of protocol by using `Statistics -> Protocol Hierarchy` 
-![[Pasted image 20261217172436.png]]
+
+![](Screenshot%202026-12-17%20172434.png)
+
 Look at that, we found some protocols. With `UDP`, we have `NTP` and `DNS`; With `TCP` we have `TLS`, `SSH` and `TCP`; In addition we also have `ICMP` and the  final one is our answer - ESP.
 Answer: `ESP`
 
