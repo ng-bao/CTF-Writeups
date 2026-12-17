@@ -4,11 +4,11 @@ My CTF writeups related to **Digital Forensics**, grouped by challenge category.
 
 ## Table of Contents
 
-- [Memory Forensics](#memory%20forensics)
-- [Network Forensics](#network%20forensics)
-- [Disk and Host Forensics](#disk%20and%20host%20forensics)
+- [Memory Forensics](#memory-forensics)
+- [Network Forensics](#network-forensics)
+- [Disk and Host Forensics](#disk-and-host-forensics)
 - [Steganography](#steganography)
-- [Endpoint Forensics](#endpoint%20forensics)
+- [Endpoint Forensics](#endpoint-forensics)
 - [Misc](#misc)
 
 ---
@@ -75,7 +75,7 @@ My CTF writeups related to **Digital Forensics**, grouped by challenge category.
 
 | Challenge       | Source         | Writeup                                  |
 | --------------- | -------------- | ---------------------------------------- |
-| GhostTunnel Lab | Cyberdefenders | [Writeup](GhostTunnel.md) |
+| GhostTunnel Lab | Cyberdefenders | [Writeup](cyberdefenders/GhostTunnel.md) |
  
 ## Misc
 
